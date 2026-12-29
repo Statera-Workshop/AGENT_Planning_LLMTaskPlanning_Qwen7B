@@ -1,0 +1,17 @@
+{
+ "name": "agt4_llm_task_planning",
+ "group": "P4_AGENT",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "above random feasible skills + 0.2, repeated replies equal",
+ "metric": "task success rate",
+ "value": 0.7,
+ "chance": 0.0725,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.073,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 08:36",
+ "notes": "LLM task planning (Huang et al. 2022, zero-shot planners): one complete plan, free text mapped to the closest admissible skill, no feedback; Qwen/Qwen2.5-7B-Instruct; 60 tasks, success for put / stack / tower / sort [0.73, 0.8, 0.47, 0.8]; at most 14 steps per robot; peak VRAM 14.3 GiB; seed 777"
+}
